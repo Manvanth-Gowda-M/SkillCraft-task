@@ -101,3 +101,25 @@ explanation. The improved prompt with a word limit, audience
 specification, and example requirement produced a concise, 
 relatable explanation. Word limits and example requirements 
 are highly effective constraints for controlling AI output.
+
+---
+
+## 💡 Key Learnings
+
+1. **Specificity wins** — the more specific your prompt, 
+   the better the output
+2. **Define your audience** — always mention who the output 
+   is for
+3. **Set format constraints** — bullet points, word limits, 
+   and structure instructions shape the response
+4. **Give context and role** — telling the AI the situation 
+   produces dramatically better results
+5. **Tone matters** — specifying formal/informal/friendly 
+   changes the entire feel of the output
+
+---
+
+## 🛠️ Tools Used
+- AI Model: Claude (claude.ai)
+- Documentation: GitHub Markdown
+---
