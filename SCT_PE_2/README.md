@@ -91,3 +91,56 @@ Variant C with a defined persona and example style produced
 the most creative and stylistically consistent result — proving 
 that few-shot prompting is the most powerful tool for 
 creative tasks.
+
+---
+
+## 🎨 Creative Task 3 — Ad Copy
+
+### Variant A (Basic)
+Write an ad for a phone
+
+### Variant B (Structured)
+Write a 3-line Instagram ad for a new smartphone targeting
+college students aged 18-22. Highlight long battery life,
+great camera, and affordable price. Use an energetic tone.
+
+### Variant C (Few-Shot)
+Here is an example of a great Instagram ad:
+"Stop scrolling. Start creating. 📸 The Nova X —
+48MP camera, all-day battery, yours for ₹15,999.
+Grab yours before it's gone. 🔥"
+Now write a similar ad for a budget laptop targeting
+college students. Keep the same punchy style and length.
+
+### 📊 Variant Comparison
+
+| Aspect | Variant A | Variant B | Variant C |
+|--------|-----------|-----------|-----------|
+| Platform fit | None | Instagram-ready | Instagram-ready |
+| Tone | Flat | Energetic | Punchy/viral |
+| Target audience | None | Defined | Defined |
+| Call to action | None | Weak | Strong |
+| Overall quality | Low | Good | Excellent |
+
+---
+
+## 💡 Key Learnings
+
+1. **Few-shot prompting** is the most powerful technique 
+   for creative tasks — examples set the style perfectly
+2. **Persona assignment** ("You are a bestselling author") 
+   dramatically shifts the quality and style
+3. **Platform context** (Instagram, LinkedIn) helps the AI 
+   match the right format and tone
+4. **Length constraints** keep creative outputs focused 
+   and usable
+5. **Domain specificity** (healthcare, education) focuses 
+   creativity in the right direction
+
+---
+
+## 🛠️ Tools Used
+- AI Model: Claude (claude.ai)
+- Technique: Few-Shot Prompting
+- Documentation: GitHub Markdown
+---
